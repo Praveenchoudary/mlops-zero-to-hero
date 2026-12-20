@@ -2,6 +2,8 @@
 
 # 1. Introduction to MLOps Lifecycle
 
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/67563aef-34a8-4f13-bdc6-67bc3d5329a2" />
+
 ## What Is the MLOps Lifecycle?
 
 The MLOps Lifecycle is a continuous process used to develop, train, test, deploy, monitor, and maintain Machine Learning models in production environments.
